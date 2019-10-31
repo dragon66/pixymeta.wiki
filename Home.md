@@ -1,4 +1,4 @@
-Here I am going to show some an examples on how to use "pixymeta" library:
+Here I am going to show some examples on how to use "pixymeta" library:
 ```java
 import java.awt.image.BufferedImage;
 import java.io.FileInputStream;
